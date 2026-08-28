@@ -1,1 +1,2 @@
-*Replace with your own content, instructions in `Exercise.md`*
+my names is Daniel Nava and im 23 years old. Im from Helsinki and a huge enjoyer of sports. Most of the sport i practise on a regular basis is jiu-jiutsu, running and going to the gym. 
+Im half Indian and a quarter finnish and italian. 
